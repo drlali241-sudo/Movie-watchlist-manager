@@ -1,0 +1,41 @@
+================================
+     MOVIE WATCHLIST MANAGER
+================================
+1. Add Movie
+2. View All Movies
+3. Search Movie
+4. Mark Movie as Watched
+5. Delete Movie
+6. Exit
+
+Enter your choice: 2
+This option is not available yet.
+
+================================
+     MOVIE WATCHLIST MANAGER
+================================
+1. Add Movie
+2. View All Movies
+3. Search Movie
+4. Mark Movie as Watched
+5. Delete Movie
+6. Exit
+
+Enter your choice: 1
+Enter movie title: RRR
+Enter movie genre: Action
+Enter release year: 2022
+Movie added successfully!
+
+================================
+     MOVIE WATCHLIST MANAGER
+================================
+1. Add Movie
+2. View All Movies
+3. Search Movie
+4. Mark Movie as Watched
+5. Delete Movie
+6. Exit
+
+Enter your choice: 6
+Thank you for using Movie Watchlist Manager!
