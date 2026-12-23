@@ -1,0 +1,78 @@
+================================
+     MOVIE WATCHLIST MANAGER
+================================
+1. Add Movie
+2. View All Movies
+3. Search Movie
+4. Mark Movie as Watched
+5. Delete Movie
+6. Exit
+
+Enter your choice: 2
+
+========== ALL MOVIES ==========
+
+Movie 1
+Title: RRR
+Genre: Action
+Year: 2022
+Status: Not Watched
+
+Movie 2
+Title: Avengers
+Genre: Science-fiction
+Year: 2010
+Status: Not Watched
+
+Movie 3
+Title: spider man
+Genre: action
+Year: 2026
+Status: Not Watched
+
+Movie 4
+Title: KGF 2
+Genre: Thriller
+Year: 2022
+Status: Not Watched
+
+Movie 5
+Title: Kantara 2
+Genre: devotion
+Year: 2025
+Status: Not Watched
+
+================================
+
+================================
+     MOVIE WATCHLIST MANAGER
+================================
+1. Add Movie
+2. View All Movies
+3. Search Movie
+4. Mark Movie as Watched
+5. Delete Movie
+6. Exit
+
+Enter your choice: 3
+Enter movie title to search: RRR
+
+========== MOVIE FOUND ==========
+Title: RRR
+Genre: Action
+Year: 2022
+Status: Not Watched
+=================================
+
+================================
+     MOVIE WATCHLIST MANAGER
+================================
+1. Add Movie
+2. View All Movies
+3. Search Movie
+4. Mark Movie as Watched
+5. Delete Movie
+6. Exit
+
+Enter your choice: 6
+Thank you for using Movie Watchlist Manager!
