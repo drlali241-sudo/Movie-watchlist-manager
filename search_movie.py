@@ -5,84 +5,51 @@ import os
 FILE_NAME = "movies.json"
 
 
-# Load movie details from JSON file
-def load_movies():
-    if not os.path.exists(FILE_NAME):
-        return []
-
-    try:
-        with open(FILE_NAME, "r") as file:
-            return json.load(file)
-    except (json.JSONDecodeError, OSError):
-        print("Error reading movie data!")
-        return []
-
-
-# Display all movies
 def view_movies():
-    movies = load_movies()
+    if not os.path.exists(FILE_NAME):
+        print("No movies found!")
+        return
+
+    with open(FILE_NAME, "r") as file:
+        movies = json.load(file)
 
     if not movies:
-        print("\nNo movies found in your watchlist!")
+        print("No movies in your watchlist!")
         return
 
-    print("\n========== YOUR MOVIE WATCHLIST ==========")
+    print("\n========== ALL MOVIES ==========")
 
-    for index, movie in enumerate(movies, start=1):
-        print("\nMovie Number:", index)
+    for i, movie in enumerate(movies, start=1):
+        status = "Watched" if movie["watched"] else "Not Watched"
+
+        print(f"\nMovie {i}")
         print("Title:", movie["title"])
         print("Genre:", movie["genre"])
-        print("Release Year:", movie["year"])
-        print("Watched:", "Yes" if movie["watched"] else "No")
+        print("Year:", movie["year"])
+        print("Status:", status)
 
-    print("\n==========================================")
+    print("\n================================")
 
 
-# Search movie by title
 def search_movie(title):
-    if not title.strip():
-        print("Movie title cannot be empty!")
+    if not os.path.exists(FILE_NAME):
+        print("No movies found!")
         return
 
-    movies = load_movies()
+    with open(FILE_NAME, "r") as file:
+        movies = json.load(file)
+
     found = False
 
     for movie in movies:
         if title.lower() in movie["title"].lower():
-            print("\nMovie Found!")
-            print("----------------------------")
+            print("\n========== MOVIE FOUND ==========")
             print("Title:", movie["title"])
             print("Genre:", movie["genre"])
-            print("Release Year:", movie["year"])
-            print("Watched:", "Yes" if movie["watched"] else "No")
-            print("----------------------------")
+            print("Year:", movie["year"])
+            print("Status:", "Watched" if movie["watched"] else "Not Watched")
+            print("=================================")
             found = True
 
     if not found:
-        print("\nMovie not found in your watchlist!")
-
-
-# Main menu for search and view
-if __name__ == "__main__":
-
-    while True:
-        print("\n====== MOVIE SEARCH MENU ======")
-        print("1. View All Movies")
-        print("2. Search Movie")
-        print("3. Exit")
-
-        choice = input("Enter your choice: ")
-
-        if choice == "1":
-            view_movies()
-
-        elif choice == "2":
-            title = input("Enter movie title to search: ")
-            search_movie(title)
-
-        elif choice == "3":
-            print("Returning to main program...")
-            break
-
-        else:
-            print("Invalid choice! Please try again.")
+        print("Movie not found!")
