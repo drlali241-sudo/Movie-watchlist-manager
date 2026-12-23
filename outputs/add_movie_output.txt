@@ -1,0 +1,36 @@
+
+================================
+     MOVIE WATCHLIST MANAGER
+================================
+1. Add Movie
+2. View All Movies
+3. Search Movie
+4. Mark Movie as Watched
+5. Delete Movie
+6. Exit
+
+Enter your choice: This option is not available yet.
+
+================================
+     MOVIE WATCHLIST MANAGER
+================================
+1. Add Movie
+2. View All Movies
+3. Search Movie
+4. Mark Movie as Watched
+5. Delete Movie
+6. Exit
+
+Enter your choice: Enter movie title: Enter movie genre: Enter release year: Movie added successfully!
+
+================================
+     MOVIE WATCHLIST MANAGER
+================================
+1. Add Movie
+2. View All Movies
+3. Search Movie
+4. Mark Movie as Watched
+5. Delete Movie
+6. Exit
+
+Enter your choice: Thank you for using Movie Watchlist Manager!
