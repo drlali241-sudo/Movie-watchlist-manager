@@ -1,0 +1,110 @@
+================================
+     MOVIE WATCHLIST MANAGER
+================================
+1. Add Movie
+2. View All Movies
+3. Search Movie
+4. Mark Movie as Watched
+5. Delete Movie
+6. Exit
+
+Enter your choice: 2
+
+========== YOUR MOVIE WATCHLIST ==========
+
+Movie Number: 1
+Title: RRR
+Genre: Action
+Release Year: 2022
+Watched: No
+
+Movie Number: 2
+Title: Avengers
+Genre: Science-fiction
+Release Year: 2010
+Watched: No
+
+Movie Number: 3
+Title: spider man
+Genre: action
+Release Year: 2026
+Watched: No
+
+Movie Number: 4
+Title: KGF 2
+Genre: Thriller
+Release Year: 2022
+Watched: No
+
+Movie Number: 5
+Title: Kantara 2
+Genre: devotion
+Release Year: 2025
+Watched: No
+
+Movie Number: 6
+Title: RRR
+Genre: Action
+Release Year: 2022
+Watched: No
+
+==========================================
+
+================================
+     MOVIE WATCHLIST MANAGER
+================================
+1. Add Movie
+2. View All Movies
+3. Search Movie
+4. Mark Movie as Watched
+5. Delete Movie
+6. Exit
+
+Enter your choice: 5
+Enter movie title to delete: RRR
+Movie Found: RRR
+Are you sure you want to delete? (yes/no): yes
+Movie deleted successfully!
+
+================================
+     MOVIE WATCHLIST MANAGER
+================================
+1. Add Movie
+2. View All Movies
+3. Search Movie
+4. Mark Movie as Watched
+5. Delete Movie
+6. Exit
+
+Enter your choice: 5
+Enter movie title to delete: spider man
+Movie Found: spider man
+Are you sure you want to delete? (yes/no): yes
+Movie deleted successfully!
+
+================================
+     MOVIE WATCHLIST MANAGER
+================================
+1. Add Movie
+2. View All Movies
+3. Search Movie
+4. Mark Movie as Watched
+5. Delete Movie
+6. Exit
+
+Enter your choice: 4
+Enter movie title: RRR
+Movie marked as watched successfully!
+
+================================
+     MOVIE WATCHLIST MANAGER
+================================
+1. Add Movie
+2. View All Movies
+3. Search Movie
+4. Mark Movie as Watched
+5. Delete Movie
+6. Exit
+
+Enter your choice: 6
+Thank you for using Movie Watchlist Manager!
