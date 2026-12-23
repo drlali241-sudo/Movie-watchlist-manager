@@ -16,5 +16,17 @@
         "genre": "action",
         "year": "2026",
         "watched": false
+    },
+    {
+        "title": "KGF 2",
+        "genre": "Thriller",
+        "year": "2022",
+        "watched": false
+    },
+    {
+        "title": "Kantara 2",
+        "genre": "devotion",
+        "year": "2025",
+        "watched": false
     }
 ]
