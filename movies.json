@@ -1,8 +1,20 @@
 [
     {
-        "title": "aaa",
-        "genre": "vv",
-        "year": 2025,
+        "title": "RRR",
+        "genre": "Action",
+        "year": "2022",
+        "watched": false
+    },
+    {
+        "title": "Avengers",
+        "genre": "Science-fiction",
+        "year": "2010",
+        "watched": false
+    },
+    {
+        "title": "spider man",
+        "genre": "action",
+        "year": "2026",
         "watched": false
     }
 ]
