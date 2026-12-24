@@ -3,6 +3,7 @@
         "title": "RRR",
         "genre": "Action",
         "year": "2022",
+/// feature/integration
         "watched": true
     },
     {
@@ -21,6 +22,34 @@
         "title": "aaa",
         "genre": "cccc",
         "year": 2026,
+=======
+///// main
         "watched": false
-    }
+    },
+    {
+        "title": "Avengers",
+        "genre": "Science-fiction",
+        "year": "2010",
+        "watched": false
+    },
+    {
+        "title": "spider man",
+        "genre": "action",
+        "year": "2026",
+        "watched": false
+    },
+    {
+        "title": "KGF 2",
+        "genre": "Thriller",
+        "year": "2022",
+        "watched": false
+    },
+    {
+        "title": "Kantara 2",
+        "genre": "devotion",
+        "year": "2025",
+
+        "watched": false
+    },
+    
 ]
